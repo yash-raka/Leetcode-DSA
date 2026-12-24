@@ -332,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/yash-raka/Leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/yash-raka/Leetcode-DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0268-missing-number](https://github.com/yash-raka/Leetcode-DSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/yash-raka/Leetcode-DSA/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/yash-raka/Leetcode-DSA/tree/master/0509-fibonacci-number) |
 | [1512-number-of-good-pairs](https://github.com/yash-raka/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/yash-raka/Leetcode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -497,4 +498,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/yash-raka/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/yash-raka/Leetcode-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
