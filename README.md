@@ -278,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/yash-raka/Leetcode-DSA/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/yash-raka/Leetcode-DSA/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/yash-raka/Leetcode-DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3894-traffic-signal-color](https://github.com/yash-raka/Leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2553-separate-the-digits-in-an-array](https://github.com/yash-raka/Leetcode-DSA/tree/master/2553-separate-the-digits-in-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/yash-raka/Leetcode-DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3842-toggle-light-bulbs](https://github.com/yash-raka/Leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/yash-raka/Leetcode-DSA/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/yash-raka/Leetcode-DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## String Matching
 |  |
@@ -361,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yash-raka/Leetcode-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3783-mirror-distance-of-an-integer](https://github.com/yash-raka/Leetcode-DSA/tree/master/3783-mirror-distance-of-an-integer) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/yash-raka/Leetcode-DSA/tree/master/3857-minimum-cost-to-split-into-ones) |
+| [3894-traffic-signal-color](https://github.com/yash-raka/Leetcode-DSA/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/yash-raka/Leetcode-DSA/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/yash-raka/Leetcode-DSA/tree/master/3945-digit-frequency-score) |
 ## Counting
